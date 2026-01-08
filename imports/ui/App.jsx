@@ -6,6 +6,7 @@ import { TaskForm } from "./TaskForm";
 import BamUploader from "./BamUploader";
 import { BamCollection } from "/imports/api/BamCollection";
 import SubmitButton from "./SubmitButton";
+import HilbertCurveViewArea from "./ViewArea";
 
 
 export const App = () => {
@@ -28,6 +29,7 @@ export const App = () => {
       <BamUploader/>
       <BamUploader/>
       <BamUploader/>
+      <HilbertCurveViewArea/>
       <ul>
         {tasks.map((task) => (
           <Task key={task._id} task={task} />

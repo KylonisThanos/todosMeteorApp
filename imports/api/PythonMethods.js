@@ -8,10 +8,10 @@ import path from "node:path";
 Meteor.methods({
   async runCountC() {
     return new Promise((resolve, reject) => {
-      
+
       const scriptPath = Assets.absoluteFilePath("scripts/countC.py");
 
-      
+
       const buildRoot = process.cwd();
       const targetAbs = path.resolve(buildRoot, "assets/app/uploads/bam");
 
@@ -28,5 +28,6 @@ Meteor.methods({
       });
     });
   },
+
 });
 

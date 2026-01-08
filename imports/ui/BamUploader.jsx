@@ -33,9 +33,10 @@ export default function BamUploader() {
         },
 
         onProgress(currentProgress) {
+
           
           setProgress(Math.round(currentProgress));
-       
+            console.log("file progress" , progress)
 
         },
 
