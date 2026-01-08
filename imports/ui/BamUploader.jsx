@@ -18,7 +18,7 @@ export default function BamUploader() {
         file,
         onBeforeUpload(fileData) {
           // Check extension
-          const isBam = fileData.extension?.toLowerCase() === "txt";
+          const isBam = fileData.extension?.toLowerCase() === "bam";
           // edw to allaksa evala txt gia na testarw tin python sto server side
 
           if (!isBam) {
@@ -65,7 +65,7 @@ export default function BamUploader() {
             <progress value={progress} max="100" />
           </div>
       )}
-      {progress === 100 && <div>Upload complete!</div>}
+      {progress === 100 && <div>{setFileName}</div>}
 
     </div>
   );
