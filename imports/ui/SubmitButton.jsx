@@ -10,7 +10,7 @@ export default function SubmitButton() {
     try {
     
       const targetPath = '.meteor/local/build/programs/server/assets/app/uploads/bam'; 
-      const result = await Meteor.callAsync('runCountC', targetPath);
+      const result = await Meteor.callAsync('runFullPipeline', targetPath);
       console.log("Count from Python:", result);
     } catch (err) {
       console.error("Error running Python script:", err);
